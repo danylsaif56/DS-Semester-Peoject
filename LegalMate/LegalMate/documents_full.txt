@@ -1,0 +1,39 @@
+# LegalMate FULL demonstration data (fictional, for education only - not legal advice).
+# Format: id|title|category|description|content|tag1,tag2,tag3
+# Records 101-108 are the development set; 109-136 were added for the demonstration.
+101|Property Ownership Act|Property Law|Rules about owning property.|Sample text describing how ownership of land and buildings is recorded and transferred. Educational example only.|property,ownership,land,rights
+102|Employment Rights Act|Employment Law|Basic rights of employees.|Sample text about salary, working hours and the rights of workers. Educational example only.|employment,worker,salary,rights
+103|Family Protection Act|Family Law|Protection for family members.|Sample text about marriage, family protection and related duties. Educational example only.|family,protection,marriage
+104|Land Dispute Case|Property Law|A sample case about a land boundary dispute.|Sample case summary about two owners disputing the boundary of their land. Educational example only.|property,land,dispute,ownership
+105|Workers Compensation Act|Employment Law|Compensation for injured workers.|Sample text about compensation paid to an employee hurt at work. Educational example only.|worker,employment,compensation
+106|Tenant Rights Guide|Property Law|A guide to the rights of tenants.|Sample guide about renting a home, paying rent and the rights of tenants. Educational example only.|tenant,property,rent,rights
+107|Family Inheritance Rules|Family Law|How family property is inherited.|Sample text about how a family inherits property after a death. Educational example only.|family,inheritance,property
+108|Workplace Safety Rules|Employment Law|Safety duties of employers.|Sample text about keeping a workplace safe for every worker. Educational example only.|worker,safety,workplace
+109|Land Registration Rules|Property Law|How land ownership is registered.|Sample text for the land registration rules. Educational example only.|land,ownership,registration,property
+110|Boundary Wall Dispute|Property Law|A sample case about a shared boundary wall.|Sample text for the boundary wall dispute. Educational example only.|boundary,land,dispute,court
+111|Lease Agreement Basics|Property Law|What a lease agreement should contain.|Sample text for the lease agreement basics. Educational example only.|lease,agreement,tenant,rent
+112|Rent Increase Notice Guide|Property Law|Notice needed before rent is raised.|Sample text for the rent increase notice guide. Educational example only.|rent,tenant,notice,lease
+113|Property Transfer Procedure|Property Law|Steps to transfer property to a buyer.|Sample text for the property transfer procedure. Educational example only.|property,ownership,transfer,registration
+114|Eviction Process Guide|Property Law|How a tenant can lawfully be evicted.|Sample text for the eviction process guide. Educational example only.|tenant,eviction,notice,court
+115|Minimum Wage Regulation|Employment Law|Lowest pay allowed for workers.|Sample text for the minimum wage regulation. Educational example only.|salary,worker,employment,payment
+116|Unfair Dismissal Case|Employment Law|A sample case about a wrongful dismissal.|Sample text for the unfair dismissal case. Educational example only.|termination,employment,dispute,court
+117|Employee Termination Notice Rules|Employment Law|Notice owed when ending a job.|Sample text for the employee termination notice rules. Educational example only.|termination,notice,employment,worker
+118|Overtime Pay Guidelines|Employment Law|Pay for hours worked beyond the normal day.|Sample text for the overtime pay guidelines. Educational example only.|salary,worker,payment,employment
+119|Factory Safety Standards|Employment Law|Safety rules for factory workers.|Sample text for the factory safety standards. Educational example only.|safety,worker,workplace,compensation
+120|Marriage Registration Rules|Family Law|How a marriage is officially registered.|Sample text for the marriage registration rules. Educational example only.|marriage,registration,family
+121|Divorce Procedure Guide|Family Law|Steps in ending a marriage through the court.|Sample text for the divorce procedure guide. Educational example only.|divorce,marriage,court,family
+122|Child Custody Case|Family Law|A sample case about custody of a child.|Sample text for the child custody case. Educational example only.|custody,family,court,dispute
+123|Inheritance Distribution Act|Family Law|How an estate is shared among heirs.|Sample text for the inheritance distribution act. Educational example only.|inheritance,family,property,ownership
+124|Guardianship Rules|Family Law|Who may care for a child or dependant.|Sample text for the guardianship rules. Educational example only.|custody,protection,family
+125|Sale Agreement Essentials|Contract Law|Key terms of a sale agreement.|Sample text for the sale agreement essentials. Educational example only.|contract,agreement,payment
+126|Breach of Contract Case|Contract Law|A sample case about a broken contract.|Sample text for the breach of contract case. Educational example only.|contract,breach,dispute,court
+127|Service Contract Guide|Contract Law|Contracts for paid services.|Sample text for the service contract guide. Educational example only.|contract,agreement,payment,breach
+128|Partnership Agreement Rules|Contract Law|Agreements between business partners.|Sample text for the partnership agreement rules. Educational example only.|contract,agreement,partnership
+129|Consumer Protection Act|Consumer Law|Basic protection for buyers.|Sample text for the consumer protection act. Educational example only.|consumer,protection,refund,warranty
+130|Product Warranty Claims|Consumer Law|How to claim under a product warranty.|Sample text for the product warranty claims. Educational example only.|warranty,consumer,refund,dispute
+131|Online Shopping Refund Rules|Consumer Law|Refunds for goods bought online.|Sample text for the online shopping refund rules. Educational example only.|refund,consumer,payment
+132|Fraud Complaint Procedure|Criminal Law|How to report and pursue a fraud.|Sample text for the fraud complaint procedure. Educational example only.|fraud,court,evidence,penalty
+133|Theft Offence Case|Criminal Law|A sample case about a theft charge.|Sample text for the theft offence case. Educational example only.|theft,court,evidence,penalty
+134|Cheque Dishonour Offence|Criminal Law|Penalties for a bounced cheque.|Sample text for the cheque dishonour offence. Educational example only.|fraud,payment,penalty,court
+135|Court Evidence Rules|Criminal Law|What counts as evidence in court.|Sample text for the court evidence rules. Educational example only.|evidence,court,procedure
+136|Consumer Fraud Case|Consumer Law|A sample case about a deceptive seller.|Sample text for the consumer fraud case. Educational example only.|consumer,fraud,refund,dispute

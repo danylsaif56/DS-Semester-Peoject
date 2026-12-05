@@ -127,13 +127,20 @@
   <ItemGroup>
     <ClCompile Include="DataLoader.cpp" />
     <ClCompile Include="DocumentManager.cpp" />
+    <ClCompile Include="Graph.cpp" />
+    <ClCompile Include="HashTable.cpp" />
+    <ClCompile Include="IdList.cpp" />
+    <ClCompile Include="LinkedList.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Menu.cpp" />
     <ClCompile Include="SystemManager.cpp" />
-    <ClCompile Include="test_main.cpp" />
+    <ClCompile Include="test_main.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="test_part1.cpp" />
     <ClCompile Include="test_part2.cpp" />
     <ClCompile Include="test_part3.cpp" />
+    <ClCompile Include="test_part4.cpp" />
     <ClCompile Include="TreeComparison.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -143,9 +150,14 @@
     <ClInclude Include="DataLoader.h" />
     <ClInclude Include="Document.h" />
     <ClInclude Include="DocumentManager.h" />
+    <ClInclude Include="Graph.h" />
+    <ClInclude Include="HashTable.h" />
+    <ClInclude Include="IdList.h" />
     <ClInclude Include="InputUtils.h" />
+    <ClInclude Include="LinkedList.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="SystemManager.h" />
+    <ClInclude Include="TextNormalize.h" />
     <ClInclude Include="TreeComparison.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
