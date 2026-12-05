@@ -1,8 +1,7 @@
 DATA STRUCTURES LAB - SEMESTER PROJECT SUBMISSION
 ==================================================
 
-ZIP file name : DSLab_[SECTION]_Group[NUMBER]_LegalMate.zip
-                (example format: DSLab_BAI3C_Group7_AnimeScheduler)
+ZIP file name : DSLab_BSAI-3C_Group10_LegalMate.zip
 
 PROJECT TITLE
 -------------
@@ -38,30 +37,29 @@ ZIP CONTENTS CHECKLIST
 
 LINKEDIN POST TEXT
 ------------------
-(Write the post in your own words. This is a starting point; replace everything
-in [BRACKETS] with your real experience, and remove anything that is not true.)
+Excited to share our semester project: LegalMate – AI-Based Legal Document Explorer developed in collaboration with Daniyal Ahmed Saif.
 
-Excited to share our Data Structures Lab semester project: LegalMate, a searchable
-library of legal documents built in C++ from scratch.
+LegalMate is a C++ application designed to organize legal documents, search them by keywords and categories, and recommend related documents using predefined tags. 
 
-It uses five data structures that work together:
-- A BST to find documents by ID
-- An AVL tree to find documents by title
-- Linked lists for tags and search history
-- A hash table with chaining for keyword and category search
-- A graph that links related documents by shared tags
+LegalMate can be useful in fields such as legal research, law firms, courts and legal education, where organizing large collections of legal documents and quickly finding relevant information can save time and improve accessibility.
 
-One thing that surprised us: [YOUR OWN EXAMPLE - e.g. what the BST vs AVL height
-comparison showed you when documents were added in order].
+We used five data structures to build the project:
 
-What I learned about data structures: [YOUR OWN WORDS - e.g. why balancing matters,
-how an index differs from the data it points to, how to keep several structures consistent].
+- BST: Searching documents by ID.
+- AVL Tree: Searching documents by title.
+- Linked Lists: Managing tags and search history.
+- Hash Table (Chaining): Searching documents by keywords and categories.
+- Graph: Connecting related documents based on shared tags.
 
-What I learned about building projects in the era of AI: [YOUR OWN HONEST WORDS - e.g.
-what you used AI for, what you had to check or fix yourself, and what you now understand
-well enough to explain without it].
+Working on LegalMate helped me understand how different data structures can work together to solve a practical problem. It also gave me hands-on experience with implementing these structures and managing data across different components.
 
-Thank you [INSTRUCTOR NAME / @TAG] for the guidance.
-GitHub: https://github.com/danylsaif56/DS-Semester-Peoject
-#DataStructures #Cpp #SoftwareEngineering #NUCES
-(Attach the project poster and TAG your instructor.)
+Overall, it was a valuable learning experience and a great opportunity to apply concepts from our coursework in a practical project.
+
+A special thanks to Shehroz Tariq for the guidance and support throughout the project.
+
+GitHub Repository:
+https://lnkd.in/e5HphB7E
+
+#DataStructures #C++ #NUCES
+
+
