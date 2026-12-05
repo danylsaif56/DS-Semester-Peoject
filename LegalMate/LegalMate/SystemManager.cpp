@@ -385,6 +385,58 @@ int SystemManager::getHistoryCount() const
 
 // ---------------------------------------------------------------- display / info
 
+const Document* SystemManager::getDocumentAt(int index)
+{
+    return repository.getAt(index);
+}
+
+int SystemManager::getSearchHistory(string* out, int maxItems) const
+{
+    int count = 0;
+    for (const TagNode* node = searchHistory; node != nullptr && count < maxItems; node = node->next)
+    {
+        out[count] = node->tag;
+        count++;
+    }
+    return count;
+}
+
+static HashStats makeStats(const HashTable& table)
+{
+    HashStats stats;
+    stats.entries = table.getEntryCount();
+    stats.bucketsUsed = table.getBucketsUsed();
+    stats.bucketCount = HASH_TABLE_SIZE;
+    stats.longestChain = table.getLongestChain();
+    stats.loadFactor = table.getLoadFactor();
+    return stats;
+}
+
+HashStats SystemManager::getKeywordStats() const
+{
+    return makeStats(keywordIndex);
+}
+
+HashStats SystemManager::getCategoryStats() const
+{
+    return makeStats(categoryIndex);
+}
+
+int SystemManager::getEdgeCount() const
+{
+    return graph.edgeCount();
+}
+
+int SystemManager::getIdIndexHeight() const
+{
+    return idIndex.height();
+}
+
+int SystemManager::getTitleIndexHeight() const
+{
+    return titleIndex.height();
+}
+
 void SystemManager::displayAllDocuments() const
 {
     repository.displayAll();

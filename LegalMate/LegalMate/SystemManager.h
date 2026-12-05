@@ -12,6 +12,16 @@
 #include "HashTable.h"    // Daniyal: keyword index and category index
 #include "Graph.h"        // Daniyal: related documents
 
+// Numbers shown by the hash-table statistics (menu option 12 and the web page).
+struct HashStats
+{
+    int entries;        // distinct keys stored
+    int bucketsUsed;    // buckets that hold at least one key
+    int bucketCount;    // total buckets (HASH_TABLE_SIZE)
+    int longestChain;   // most keys in one bucket
+    double loadFactor;  // entries / bucketCount
+};
+
 const int MAX_RESULTS = 1000;   // size of the result buffers used by the menu
 const int MAX_HISTORY = 10;     // how many recent searches are remembered
 
@@ -77,6 +87,15 @@ public:
     void recordSearch(const std::string& term);
     void printSearchHistory() const;
     int getHistoryCount() const;
+
+    // Read-only information used by the web interface.
+    const Document* getDocumentAt(int index);                  // nullptr if out of range
+    int getSearchHistory(std::string* out, int maxItems) const; // oldest first
+    HashStats getKeywordStats() const;
+    HashStats getCategoryStats() const;
+    int getEdgeCount() const;          // edges in the related-documents graph
+    int getIdIndexHeight() const;      // height of the real BST (IDs)
+    int getTitleIndexHeight() const;   // height of the real AVL tree (titles)
 
     void displayAllDocuments() const;
     void printHashStatistics() const;

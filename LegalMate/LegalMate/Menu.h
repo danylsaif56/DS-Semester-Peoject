@@ -32,6 +32,7 @@ private:
     void viewRelated();
     void compareTrees();
     void checkConsistency();
+    void openWebInterface();
 
 public:
     explicit Menu(SystemManager& systemManager);

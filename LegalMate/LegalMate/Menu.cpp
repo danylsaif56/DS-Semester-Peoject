@@ -1,6 +1,7 @@
 #include "Menu.h"
 #include "InputUtils.h"
 #include "TreeComparison.h"
+#include "WebServer.h"
 #include <iostream>
 
 using namespace std;
@@ -60,6 +61,7 @@ void Menu::showMenu() const
     cout << "11. Compare BST and AVL Heights" << endl;
     cout << "12. Hash Table Statistics" << endl;
     cout << "13. Check Consistency (debug)" << endl;
+    cout << "14. Open Web Interface (browser)" << endl;
     cout << "0. Exit" << endl;
 }
 
@@ -360,6 +362,13 @@ void Menu::checkConsistency()
     }
 }
 
+void Menu::openWebInterface()
+{
+    cout << "\nStarting the web interface ..." << endl;
+    runWebServer(system, 8080, "index.html", true);
+    cout << "Web interface stopped. Back to the menu." << endl;
+}
+
 // ---------------------------------------------------------------- main loop
 
 void Menu::run()
@@ -390,8 +399,9 @@ void Menu::run()
             case 11: compareTrees();                    break;
             case 12: system.printHashStatistics();      break;
             case 13: checkConsistency();                break;
+            case 14: openWebInterface();                break;
             case 0:  running = false;                   break;
-            default: cout << "Invalid option. Please choose a number from 0 to 13." << endl;
+            default: cout << "Invalid option. Please choose a number from 0 to 14." << endl;
         }
     }
 

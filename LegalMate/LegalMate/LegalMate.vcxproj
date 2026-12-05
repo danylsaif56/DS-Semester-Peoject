@@ -142,6 +142,7 @@
     <ClCompile Include="test_part3.cpp" />
     <ClCompile Include="test_part4.cpp" />
     <ClCompile Include="TreeComparison.cpp" />
+    <ClCompile Include="WebServer.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AVL.h" />
@@ -159,6 +160,7 @@
     <ClInclude Include="SystemManager.h" />
     <ClInclude Include="TextNormalize.h" />
     <ClInclude Include="TreeComparison.h" />
+    <ClInclude Include="WebServer.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
