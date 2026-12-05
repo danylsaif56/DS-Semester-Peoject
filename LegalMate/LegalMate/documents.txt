@@ -1,0 +1,10 @@
+# LegalMate sample data (fictional, for education only - not legal advice).
+# Format: id|title|category|description|content|tag1,tag2,tag3
+101|Property Ownership Act|Property Law|Rules about owning property.|Sample text describing how ownership of land and buildings is recorded and transferred. Educational example only.|property,ownership,land,rights
+102|Employment Rights Act|Employment Law|Basic rights of employees.|Sample text about salary, working hours and the rights of workers. Educational example only.|employment,worker,salary,rights
+103|Family Protection Act|Family Law|Protection for family members.|Sample text about marriage, family protection and related duties. Educational example only.|family,protection,marriage
+104|Land Dispute Case|Property Law|A sample case about a land boundary dispute.|Sample case summary about two owners disputing the boundary of their land. Educational example only.|property,land,dispute,ownership
+105|Workers Compensation Act|Employment Law|Compensation for injured workers.|Sample text about compensation paid to an employee hurt at work. Educational example only.|worker,employment,compensation
+106|Tenant Rights Guide|Property Law|A guide to the rights of tenants.|Sample guide about renting a home, paying rent and the rights of tenants. Educational example only.|tenant,property,rent,rights
+107|Family Inheritance Rules|Family Law|How family property is inherited.|Sample text about how a family inherits property after a death. Educational example only.|family,inheritance,property
+108|Workplace Safety Rules|Employment Law|Safety duties of employers.|Sample text about keeping a workplace safe for every worker. Educational example only.|worker,safety,workplace

@@ -1,5 +1,5 @@
 // Standalone tests for Part 1: DocumentManager + BST.
-// Build:  g++ -std=c++11 -Wall -Wextra test_part1.cpp DocumentManager.cpp -o test_part1
+// Run through test_main.cpp (see test_main.cpp for the build command).
 #include <iostream>
 #include <string>
 #include <sstream>
@@ -8,16 +8,16 @@
 
 using namespace std;
 
-int passed = 0;
-int failed = 0;
+static int passed = 0;
+static int failed = 0;
 
-void check(bool condition, const string& name)
+static void check(bool condition, const string& name)
 {
     if (condition) { passed++; cout << "[PASS] " << name << endl; }
     else           { failed++; cout << "[FAIL] " << name << endl; }
 }
 
-Document makeDoc(int id, const string& title, const string& category)
+static Document makeDoc(int id, const string& title, const string& category)
 {
     Document d;
     d.id = id;
@@ -28,14 +28,14 @@ Document makeDoc(int id, const string& title, const string& category)
     return d;
 }
 
-string inorderToString(const BST<int>& tree)
+static string inorderToString(const BST<int>& tree)
 {
     ostringstream out;
     tree.inorder(out);
     return out.str();
 }
 
-void testRepository()
+static void testRepository()
 {
     cout << "\n--- Repository tests ---" << endl;
     DocumentManager repo;
@@ -84,7 +84,7 @@ void testRepository()
     small.displayAll();
 }
 
-void testBSTBasic()
+static void testBSTBasic()
 {
     cout << "\n--- BST basic tests ---" << endl;
     BST<int> tree;
@@ -115,7 +115,7 @@ void testBSTBasic()
     check(tree.fillInorder(arr, 3) == 3, "fillInorder respects maxSize");
 }
 
-void testBSTDelete()
+static void testBSTDelete()
 {
     cout << "\n--- BST delete tests ---" << endl;
     BST<int> tree;
@@ -145,7 +145,7 @@ void testBSTDelete()
     check(tree.search(7) && tree.size() == 1, "tree reusable after emptying");
 }
 
-void testBSTSkewed()
+static void testBSTSkewed()
 {
     cout << "\n--- BST skewed test ---" << endl;
     BST<int> tree;
@@ -160,7 +160,7 @@ void testBSTSkewed()
     check(names.height() == 3, "BST<string> height correct");
 }
 
-int main()
+int runPart1Tests()
 {
     testRepository();
     testBSTBasic();
@@ -169,5 +169,5 @@ int main()
 
     cout << "\n=============================" << endl;
     cout << "Passed: " << passed << "   Failed: " << failed << endl;
-    return failed == 0 ? 0 : 1;
+    return failed;
 }
