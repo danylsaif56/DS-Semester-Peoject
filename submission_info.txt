@@ -1,0 +1,67 @@
+DATA STRUCTURES LAB - SEMESTER PROJECT SUBMISSION
+==================================================
+
+ZIP file name : DSLab_[SECTION]_Group[NUMBER]_LegalMate.zip
+                (example format: DSLab_BAI3C_Group7_AnimeScheduler)
+
+PROJECT TITLE
+-------------
+LegalMate - AI-Based Legal Document Explorer
+(Searchable legal document library built with a BST, AVL tree, linked lists,
+ hash tables and a graph)
+
+GROUP MEMBERS
+-------------
+1. Muhammad Farooq Hanif
+   Roll number : 25F-0032
+   Section     : BSAI-3C
+   Email       : f250032@cfd.nu.edu.pk
+
+2. Daniyal Ahmed Saif
+   Roll number : 25F-0032
+   Section     : BSAI-3C
+   Email       : f250070@cfd.nu.edu.pk
+
+Group number : 10
+
+GITHUB REPOSITORY
+-----------------
+https://github.com/danylsaif56/DS-Semester-Peoject
+(Check that the repository is visible to your instructor and contains the full code.)
+
+ZIP CONTENTS CHECKLIST
+----------------------
+[ ] Complete source code (no x64, .vs or testing_sub folders)
+[ ] Demonstration video
+[ ] Project poster
+[ ] This TXT file
+
+LINKEDIN POST TEXT
+------------------
+(Write the post in your own words. This is a starting point; replace everything
+in [BRACKETS] with your real experience, and remove anything that is not true.)
+
+Excited to share our Data Structures Lab semester project: LegalMate, a searchable
+library of legal documents built in C++ from scratch.
+
+It uses five data structures that work together:
+- A BST to find documents by ID
+- An AVL tree to find documents by title
+- Linked lists for tags and search history
+- A hash table with chaining for keyword and category search
+- A graph that links related documents by shared tags
+
+One thing that surprised us: [YOUR OWN EXAMPLE - e.g. what the BST vs AVL height
+comparison showed you when documents were added in order].
+
+What I learned about data structures: [YOUR OWN WORDS - e.g. why balancing matters,
+how an index differs from the data it points to, how to keep several structures consistent].
+
+What I learned about building projects in the era of AI: [YOUR OWN HONEST WORDS - e.g.
+what you used AI for, what you had to check or fix yourself, and what you now understand
+well enough to explain without it].
+
+Thank you [INSTRUCTOR NAME / @TAG] for the guidance.
+GitHub: https://github.com/danylsaif56/DS-Semester-Peoject
+#DataStructures #Cpp #SoftwareEngineering #NUCES
+(Attach the project poster and TAG your instructor.)
